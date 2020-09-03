@@ -2,7 +2,7 @@
 
 In this wiki you can find instructions on installation as well as database and code development:
 
-*insert installation system link here*
+[Installation Tutorial](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Installation)
 
 *insert tutorial to use the program link here*
 
