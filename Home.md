@@ -6,7 +6,7 @@ In this wiki you can find instructions on installation as well as database and c
 
 [Using The Program](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Using-the-program)
 
-*insert database creation tutorial here*
+[Creating Databases](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Creating-Databases)
 
 [Modules](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Modules)
 
