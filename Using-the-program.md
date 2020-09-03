@@ -1,0 +1,9 @@
+## Using the program
+### Starting the program
+To use the program you need to have [installed the program](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Installation) and any databases and/or modules you wish to use. Once you have done that you can start the program with the `launch.cmd` which is located in `C:\Component-Calculator`.
+### Selecting the database
+Once you have started the program you must then select the database you wish you use by typing in the name of the database to the input prompt.
+### Inputting requested items
+With the database selected you can then input items you wish to have the required raw materials for calculated. You can input any number of different items or the same item repeatedly however negative numbers do not work with the program so if you put in too large of a number restarting the program is advised. When you come to input the item you want you should type in the item name then press enter then type in the number of that item you wish to have. Once you have repeated the process of adding items until you are done you can then as an item input 'End' which will end the input system and begin calculating your result depending on the amount of each and amount of different items you request the time taken may be vastly different.
+### Reading the output
+Once the program is done calculating it will show you the result of the calculations which if the database is configured to do it will also show it in stacks. It will then prompt you to press enter which will then open the result in a `.txt` file which will remain unchanged until the program is run again or reinstalled.
