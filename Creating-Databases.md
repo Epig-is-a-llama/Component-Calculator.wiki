@@ -1,7 +1,7 @@
 ## Creating Databases
 The program is designed to allow for easy creation of databases and then possible publication which will lead to the database being added to the list of databases users can pick from to have installed when they first update or install the program.
 ### Creating the base file
-As the form the program needs databases in is not by any extent the most easy to build or read the dev-tools module includes a tool to convert the databases from a simple to make format, to the format used by the program. To create your own database you will need to produce a .txt file with the contents of what you want to go in the database in the form (Please note that words surrounded by asterisk (`*example*`) are variables the user must correctly configure):
+As the form the program needs databases in is not by any extent the most easy to build or read the dev-tools module includes a tool to convert the databases from a simple to make format, to the format used by the program. To create your own database you will need to produce a .txt file with the contents of what you want to go in the database in the form (Please note that words surrounded by asterisks `*example*` are variables the user must correctly configure):
 
 `Entry-*Product one*`
 
