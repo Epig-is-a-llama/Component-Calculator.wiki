@@ -1,4 +1,4 @@
-## Using the program
+## Using The Program
 ### Starting the program
 To use the program you need to have [installed the program](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Installation) and any databases and/or modules you wish to use. Once you have done that you can start the program with the `launch.cmd` which is located in `C:\Component-Calculator`.
 ### Selecting the database
