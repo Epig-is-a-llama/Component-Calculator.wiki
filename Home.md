@@ -1,12 +1,14 @@
-**Component Calculator wiki**
+# Component Calculator
 
-In this wiki you can find instructions on installation as well as database and code development.
+In this wiki you can find instructions on installation as well as database and code development:
 
 *insert installation system link here*
 
 *insert tutorial to use the program link here*
 
-*insert module page link here*
+*insert database creation tutorial here*
+
+[Modules](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Modules)
 
 *insert version system link here*
 
