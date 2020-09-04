@@ -1,6 +1,6 @@
 [Home](https://github.com/Epig-is-a-llama/Component-Calculator/wiki)
 * [Installation](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Installation)
-* * [Using The Program](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Using-The-Program)
+* [Using The Program](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Using-The-Program)
 * [Addons](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Addons)
 * * [Databases](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Databases)
 * * * [Database Installation](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Database-Installation)
