@@ -1,0 +1,2 @@
+## Addons
+In the program there are two types of addon these are [Databases](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Databases) and [Modules](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Modules) each preforms a different role in the program and the installers for them can be found in the `Addon-Installers` folder.
