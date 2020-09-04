@@ -9,5 +9,7 @@
 * * * [Module Installation](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Module-Installation)
 * * * [Core Module](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Core-Module)
 * * * [Dev Tools Module](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Dev-Tools-Module)
-* [Version System](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Version-System)
+* [Working On The Project](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Working-On-The-Project)
+* * [Getting Started](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Getting-Started)
+* * [Version System](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Version-System)
 * * [Release Building](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Release-Building)
