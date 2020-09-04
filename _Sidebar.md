@@ -1,0 +1,5 @@
+[Home](https://github.com/Epig-is-a-llama/Component-Calculator/wiki)
+* [Installation](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Installation)
+* * [Database Installation](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Database-Installation)
+* * [Module Installation](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Module-Installation)
+* * [Using The Program](https://github.com/Epig-is-a-llama/Component-Calculator/wiki/Using-The-Program)
